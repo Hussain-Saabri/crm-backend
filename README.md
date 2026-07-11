@@ -1,4 +1,4 @@
-# 🚀 GrowEasy CRM AI Data Importer (Backend)
+# 🚀 CRM AI Data Importer (Backend)
 
 [![Node.js Version](https://img.shields.io/badge/node-%3E%3D20.0.0-brightgreen)](https://nodejs.org/)
 [![Logging](https://img.shields.io/badge/Logging-Pino-orange)](https://github.com/pinojs/pino)
