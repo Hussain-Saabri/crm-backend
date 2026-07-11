@@ -104,13 +104,19 @@ Once the server starts, navigate to the following URL on your local machine to v
 ## 📂 Project Structure
 
 ```text
-src/
- ├─ controller/     # Request handling & Response parsing (upload.controller.js)
- ├─ routes/         # API endpoint definitions (upload.route.js)
- ├─ services/       # Core Business & AI Logic (upload.service.js, ai.service.js)
- ├─ utils/          # Logger (Pino), Swagger, & AI Prompts
- ├─ validations/    # Zod schemas for file validation
- └─ app.js          # Express app configuration
+backend/
+├── src/                # Core Application Source
+│   ├── controller/     # Request handling & Response parsing
+│   ├── routes/         # API endpoint definitions
+│   ├── services/       # Core Business & AI Logic
+│   ├── utils/          # Logger (Pino), Swagger, & AI Prompts
+│   ├── validations/    # Zod schemas for file validation
+│   └── app.js          # Express app configuration
+├── index.js            # Entry point for the Node.js server
+├── package.json        # Project metadata and dependencies
+├── package-lock.json   # Exact versions of installed packages
+├── .env                # Environment variables (API Key, Port)
+└── .gitignore          # Files to ignore in Git
 ```
 
 ---
