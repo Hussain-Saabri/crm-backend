@@ -7,6 +7,7 @@ import uploadRoute from "./routes/upload.route.js";
 
 
 const app = express();
+app.set('json spaces', 2);
 app.use(cors());
 app.use(express.json());
 
