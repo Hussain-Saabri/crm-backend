@@ -2,7 +2,7 @@ export const getCRMExtractionPrompt = (batchRecords) => {
     return `
 You are an intelligent data extraction assistant.
 I am providing you a JSON array of customer records extracted from a CSV file. The column names might be random or messy.
-Your task is to map each record's fields to the following EXACT keys for the GrowEasy CRM:
+Your task is to map each record's fields to the following EXACT keys for the CRM:
 - created_at
 - name
 - email

@@ -11,7 +11,7 @@ const upload = multer({ storage: multer.memoryStorage() });
  * /api/upload-csv:
  *   post:
  *     summary: Upload and process a CSV file using AI
- *     description: Accepts a CSV file containing lead information, parses it, and uses AI to map fields to the GrowEasy CRM format.
+ *     description: Accepts a CSV file containing lead information, parses it, and uses AI to map fields to the CRM format.
  *     tags:
  *       - Importer
  *     requestBody:

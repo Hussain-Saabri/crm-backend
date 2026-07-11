@@ -1,4 +1,4 @@
-# 🚀 GrowEasy CRM AI Data Importer (Backend)
+# 🚀 CRM AI Data Importer (Backend)
 
 [![Node.js Version](https://img.shields.io/badge/node-%3E%3D20.0.0-brightgreen)](https://nodejs.org/)
 [![Logging](https://img.shields.io/badge/Logging-Pino-orange)](https://github.com/pinojs/pino)
@@ -6,7 +6,7 @@
 [![AI Integration](https://img.shields.io/badge/AI-Google_Gemini-purple)](https://ai.google.dev/)
 [![Documentation](https://img.shields.io/badge/API_Docs-Swagger-blueviolet)](/api-docs)
 
-A high-performance backend built with **Node.js** and **Express**. This system acts as an intelligent data importer for the GrowEasy CRM, leveraging **Google Gemini AI** to automatically map messy CSV data into structured JSON, validated seamlessly via **Zod**.
+A high-performance backend built with **Node.js** and **Express**. This system acts as an intelligent data importer for the CRM, leveraging **Google Gemini AI** to automatically map messy CSV data into structured JSON, validated seamlessly via **Zod**.
 
 ---
 
