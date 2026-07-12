@@ -10,12 +10,8 @@ const options = {
     },
     servers: [
       {
-        url: 'http://localhost:5000',
-        description: 'Development server',
-      },
-      {
-        url: 'https://your-app-name.onrender.com',
-        description: 'Production server (Render)',
+        url: process.env.RENDER_EXTERNAL_URL || 'http://localhost:5000',
+        description: process.env.RENDER_EXTERNAL_URL ? 'Production server (Render)' : 'Development server',
       },
     ],
   },
